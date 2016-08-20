@@ -1,5 +1,5 @@
-5. Hybrid Reasoning
-5.1. Artificial Intelligence
+# 5. Hybrid Reasoning
+## 5.1. Artificial Intelligence
 ### 5.1.1. A Little History
 ### 5.1.2. Knowledge Representation and Reasoning
 ### 5.1.3. Rule Engines and Production Rule Systems (PRS)
