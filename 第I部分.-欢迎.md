@@ -1,4 +1,4 @@
-# 1. Introduction
+# 1. 简介
 ## 1.1. Introduction
 ## 1.2. Getting Involved
 ### 1.2.1. Sign up to jboss.org
